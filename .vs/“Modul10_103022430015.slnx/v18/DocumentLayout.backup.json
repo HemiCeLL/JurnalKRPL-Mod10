@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u201CModul10_103022430015\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD80F1D-45E9-41DC-AAA2-47C44A6BB238}|\u201CModul10_103022430015\\\u201CModul10_103022430015.csproj|d:\\\u201Cmodul10_103022430015\\\u201Cmodul10_103022430015\\\u201Cmodul10_103022430015.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0BD80F1D-45E9-41DC-AAA2-47C44A6BB238}|\u201CModul10_103022430015\\\u201CModul10_103022430015.csproj|solutionrelative:\u201Cmodul10_103022430015\\\u201Cmodul10_103022430015.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u201CModul10_103022430015",
+              "DocumentMoniker": "D:\\\u201CModul10_103022430015\\\u201CModul10_103022430015\\\u201CModul10_103022430015.csproj",
+              "RelativeDocumentMoniker": "\u201CModul10_103022430015\\\u201CModul10_103022430015.csproj",
+              "ToolTip": "D:\\\u201CModul10_103022430015\\\u201CModul10_103022430015\\\u201CModul10_103022430015.csproj",
+              "RelativeToolTip": "\u201CModul10_103022430015\\\u201CModul10_103022430015.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-09T06:59:21.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
